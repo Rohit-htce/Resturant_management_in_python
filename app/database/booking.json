@@ -1,0 +1,20 @@
+[
+    {
+        "id": "d9db57",
+        "name": "rohit",
+        "tables": 1,
+        "status": "booked"
+    },
+    {
+        "id": "897a8c",
+        "name": "Rohit kumar",
+        "tables": 1,
+        "status": "booked"
+    },
+    {
+        "id": "5a36e4",
+        "name": "amit",
+        "tables": 2,
+        "status": "booked"
+    }
+]

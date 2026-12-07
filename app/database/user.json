@@ -1,0 +1,98 @@
+[
+    {
+        "id": "001ab02c3",
+        "name": "Rohit kumar",
+        "email": "rk30150817632@gmail.com",
+        "password": "Rohit@2008",
+        "role": "staff",
+        "status": "active"
+    },
+    {
+        "id": "179f8395",
+        "name": "Rohitkumar",
+        "email": "Rohit@gmail.com",
+        "password": "Rohit@2008",
+        "role": "staff",
+        "status": "active"
+    },
+    {
+        "id": "36ab82e2",
+        "name": "rohit",
+        "email": "rohit123@gmail.com",
+        "password": "Rohit123",
+        "role": "staff",
+        "status": "active"
+    },
+    {
+        "id": "219798ef",
+        "name": "Amankumar",
+        "email": "Aman@gmail.com",
+        "password": "Aman@123",
+        "role": "staff",
+        "status": "active"
+    },
+    {
+        "id": "c8ddd6c9",
+        "name": "Aman kumar",
+        "email": "Amankumar@gmail.com",
+        "password": "Aman@1234",
+        "role": "staff",
+        "status": "active"
+    },
+    {
+        "id": "57e4478d",
+        "name": "rohitkumar",
+        "email": "Rohitkumar@gmail.com",
+        "password": "Rohit@1234",
+        "role": "admin",
+        "status": "active"
+    },
+    {
+        "id": "bfb3bb67",
+        "name": "ssss",
+        "email": "abc@gmail.com",
+        "password": "Kaaaa12",
+        "role": "admin",
+        "status": "active"
+    },
+    {
+        "id": "39839fa8",
+        "name": "Rohitkumar",
+        "email": "rohit@12gmail.com",
+        "password": "Rohit@12",
+        "role": "admin",
+        "status": "active"
+    },
+    {
+        "id": "41137f22",
+        "name": "Rohit",
+        "email": "rohitkumar@12gmail.com",
+        "password": "Rohit@12",
+        "role": "staff",
+        "status": "active"
+    },
+    {
+        "id": "9fbffacc",
+        "name": "Rohitkumar",
+        "email": "mohit@12gmail.com",
+        "password": "Mohit@123",
+        "role": "staff",
+        "status": "active"
+    },
+    {
+        "id": "62217d1d",
+        "name": "Anup kumar",
+        "email": "anup@gmail.com",
+        "password": "Anup@2009",
+        "role": "staff",
+        "status": "active"
+    },
+    {
+        "id": "dbdd86b4",
+        "name": "Anupkumar",
+        "email": "anupkumar@gmail.com",
+        "password": "Anup@123",
+        "role": "staff",
+        "status": "active"
+    }
+]

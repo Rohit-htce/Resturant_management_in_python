@@ -1,0 +1,65 @@
+[
+    {
+        "order_id": "aa8a1bc9",
+        "item": "Cold Drink",
+        "category": "drinks",
+        "plate": "full",
+        "qty": 2,
+        "unit_price": 40,
+        "total": 80
+    },
+    {
+        "order_id": "7296e56c",
+        "item": "Sweet Lassi",
+        "category": "drinks",
+        "plate": "full",
+        "qty": 5,
+        "unit_price": 70,
+        "total": 350
+    },
+    {
+        "order_id": "e01f0e98",
+        "item": "Coffee",
+        "category": "drinks",
+        "plate": "full",
+        "qty": 2,
+        "unit_price": 30,
+        "total": 60
+    },
+    {
+        "order_id": "fe088ca0",
+        "item": "Pastry",
+        "category": "drinks",
+        "plate": "half",
+        "qty": 1,
+        "unit_price": 35.0,
+        "total": 35.0
+    },
+    {
+        "order_id": "61230a97",
+        "item": "Pastry",
+        "category": "drinks",
+        "plate": "half",
+        "qty": 2,
+        "unit_price": 35.0,
+        "total": 70.0
+    },
+    {
+        "order_id": "bce3fce7",
+        "item": "Lassi",
+        "category": "drinks",
+        "plate": "half",
+        "qty": 2,
+        "unit_price": 30.0,
+        "total": 60.0
+    },
+    {
+        "order_id": "3dc4c630",
+        "item": "Burger",
+        "category": "veg",
+        "plate": "half",
+        "qty": 2,
+        "unit_price": 60.0,
+        "total": 120.0
+    }
+]
