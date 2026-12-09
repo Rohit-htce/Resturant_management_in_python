@@ -94,5 +94,13 @@
         "password": "Anup@123",
         "role": "staff",
         "status": "active"
+    },
+    {
+        "id": "d625c7d6",
+        "name": "Anku",
+        "email": "anku@gmail.com",
+        "password": "Anku@2005",
+        "role": "admin",
+        "status": "active"
     }
 ]
